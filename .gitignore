@@ -58,3 +58,5 @@ dkms.conf
 # IDE
 .vscode/
 .idea/
+CMakeLists.txt
+cmake-build-*/
